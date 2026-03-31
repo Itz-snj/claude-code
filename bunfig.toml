@@ -1,0 +1,11 @@
+[install]
+peer = false
+
+[define]
+"MACRO.VERSION" = '"0.0.1-local"'
+"MACRO.BUILD_TIME" = 'new Date().toISOString()'
+"MACRO.VERSION_CHANGELOG" = '""'
+"MACRO.PACKAGE_URL" = '"https://claude.ai/code"'
+"MACRO.NATIVE_PACKAGE_URL" = '""'
+"MACRO.FEEDBACK_CHANNEL" = '"https://anthropic.com/claude-code-feedback"'
+"MACRO.ISSUES_EXPLAINER" = '"https://github.com/anthropics/claude-code/issues"'
